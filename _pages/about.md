@@ -27,10 +27,10 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a Master's student in mathematics. I currently work at [Universidad de los Andes](https://matematicas.uniandes.edu.co/) in Bogotá Colombia.
+I am a graduate student in mathematics. I recently completed my Master's at [Universidad de los Andes](https://matematicas.uniandes.edu.co/) in Bogotá, Colombia, and I will soon start my PhD at [Universität Münster](https://www.uni-muenster.de/MathematicsMuenster/aboutus/index.shtml) in Germany, under the supervision of Professors [Franziska Jahnke](https://ivv5hpp.uni-muenster.de/u/fjahn_01/en/) and [Sylvy Anscombe](https://www.sylvyanscombe.com/me.html).
 
-I do research on [model theory](https://en.wikipedia.org/wiki/Model_theory), with a focus on its applications to [valued fields](https://en.wikipedia.org/wiki/Valuation_(algebra)) and [ergodic theory](https://en.wikipedia.org/wiki/Ergodic_theory).
+I work on [model theory](https://en.wikipedia.org/wiki/Model_theory), with a focus on its applications to [valued fields](https://en.wikipedia.org/wiki/Valuation_(algebra)) and [ergodic theory](https://en.wikipedia.org/wiki/Ergodic_theory).
 
-I currently work under the supervision of Professors [Sylvy Anscombe](https://www.sylvyanscombe.com/me.html), [Pablo Cubides](https://math.uniandes.edu.co/~p.cubideskovacsics/), and [Alexander Berenstein](https://matematicas.uniandes.edu.co/es/profesores/alexander-jonathan-berenstein-opscholtens).
+I did my Master's thesis under the supervision of [Sylvy Anscombe](https://www.sylvyanscombe.com/me.html), [Pablo Cubides](https://math.uniandes.edu.co/~p.cubideskovacsics/), and [Alexander Berenstein](https://matematicas.uniandes.edu.co/es/profesores/alexander-jonathan-berenstein-opscholtens).
 
-Contact me at s (dot) faciolince (at) uniandes (dot) edu (dot) co
+Contact me at s (dot) faciolince (at) uniandes (dot) edu (dot) co!
